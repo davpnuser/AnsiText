@@ -1,4 +1,3 @@
 <Solution>
-  <Project Path="../AnsiText.Test/AnsiText.Test.csproj" />
   <Project Path="AnsiText.csproj" />
 </Solution>

@@ -3,7 +3,7 @@
 		<TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
-		<AssemblyVersion>1.0.0.134</AssemblyVersion>
+		<AssemblyVersion>1.0.0.136</AssemblyVersion>
 		<Version>$(AssemblyVersion)</Version>
 		<AllowUnsafeBlocks>True</AllowUnsafeBlocks>
 		<PackageIcon>LogoPNG.png</PackageIcon>
@@ -12,11 +12,18 @@
 		<Description>AnsiText is a C# library that supports: coloring text and writing, replacing console lines, directly using the console buffer for no flickering, and more. (supports .NET 8, 9, and 10.)</Description>
 		<RepositoryUrl>https://github.com/davpnuser/AnsiText/</RepositoryUrl>
 		<PackageTags>console;color;ansi;codes;escape;buffer</PackageTags>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
 	</PropertyGroup>
 	<ItemGroup>
-	  <None Include="..\..\..\Files\Design Files\AnsiText\LogoPNG.png">
-	    <Pack>True</Pack>
-	    <PackagePath>\</PackagePath>
-	  </None>
+		<None Include="..\..\..\Files\Design Files\AnsiText\LogoPNG.png">
+			<Pack>True</Pack>
+			<PackagePath>\</PackagePath>
+		</None>
+		<None Include="..\README.md">
+		  <Pack>True</Pack>
+		  <PackagePath>\</PackagePath>
+		</None>
 	</ItemGroup>
 </Project>
